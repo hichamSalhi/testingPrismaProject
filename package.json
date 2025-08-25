@@ -3,7 +3,9 @@
   "version": "0.0.0",
   "description": "Testing Prisma for the first time",
   "main": "index.js",
+  "type": "module",
   "scripts": {
+    "start": "npm run index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "author": "hicham salhi",
